@@ -1,0 +1,8 @@
+com\qunar\java\ai\langchain4j\ChatMemoryTest.class
+com\qunar\java\ai\langchain4j\ToolsTest.class
+com\qunar\java\ai\langchain4j\PromptTest.class
+com\qunar\java\ai\langchain4j\RAGTest.class
+com\qunar\java\ai\langchain4j\AppointmentServiceTest.class
+com\qunar\java\ai\langchain4j\AIServiceTest.class
+com\qunar\java\ai\langchain4j\MongoCrudTest.class
+com\qunar\java\ai\langchain4j\LLMTest.class

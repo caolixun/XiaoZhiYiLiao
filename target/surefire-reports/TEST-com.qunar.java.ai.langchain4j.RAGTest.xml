@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.qunar.java.ai.langchain4j.RAGTest" time="2.033" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="java.class.path" value="D:\dev\java-ai-langchain4j\target\test-classes;D:\dev\java-ai-langchain4j\target\classes;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-web\3.2.6\spring-boot-starter-web-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter\3.2.6\spring-boot-starter-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot\3.2.6\spring-boot-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-logging\3.2.6\spring-boot-starter-logging-3.2.6.jar;D:\maven3.9.11-repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;D:\maven3.9.11-repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;D:\maven3.9.11-repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;D:\maven3.9.11-repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;D:\maven3.9.11-repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-json\3.2.6\spring-boot-starter-json-3.2.6.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.6\spring-boot-starter-tomcat-3.2.6.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.24\tomcat-embed-core-10.1.24.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.24\tomcat-embed-el-10.1.24.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.24\tomcat-embed-websocket-10.1.24.jar;D:\maven3.9.11-repository\org\springframework\spring-web\6.1.8\spring-web-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-beans\6.1.8\spring-beans-6.1.8.jar;D:\maven3.9.11-repository\io\micrometer\micrometer-observation\1.12.6\micrometer-observation-1.12.6.jar;D:\maven3.9.11-repository\io\micrometer\micrometer-commons\1.12.6\micrometer-commons-1.12.6.jar;D:\maven3.9.11-repository\org\springframework\spring-webmvc\6.1.8\spring-webmvc-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-aop\6.1.8\spring-aop-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-context\6.1.8\spring-context-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-expression\6.1.8\spring-expression-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-test\3.2.6\spring-boot-starter-test-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-test\3.2.6\spring-boot-test-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.6\spring-boot-test-autoconfigure-3.2.6.jar;D:\maven3.9.11-repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;D:\maven3.9.11-repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;D:\maven3.9.11-repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;D:\maven3.9.11-repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;D:\maven3.9.11-repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;D:\maven3.9.11-repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;D:\maven3.9.11-repository\org\ow2\asm\asm\9.6\asm-9.6.jar;D:\maven3.9.11-repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;D:\maven3.9.11-repository\net\bytebuddy\byte-buddy\1.14.16\byte-buddy-1.14.16.jar;D:\maven3.9.11-repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;D:\maven3.9.11-repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;D:\maven3.9.11-repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;D:\maven3.9.11-repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;D:\maven3.9.11-repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;D:\maven3.9.11-repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;D:\maven3.9.11-repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;D:\maven3.9.11-repository\net\bytebuddy\byte-buddy-agent\1.14.16\byte-buddy-agent-1.14.16.jar;D:\maven3.9.11-repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;D:\maven3.9.11-repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;D:\maven3.9.11-repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;D:\maven3.9.11-repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\maven3.9.11-repository\org\springframework\spring-core\6.1.8\spring-core-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-jcl\6.1.8\spring-jcl-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-test\6.1.8\spring-test-6.1.8.jar;D:\maven3.9.11-repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-openapi3-jakarta-spring-boot-starter\4.3.0\knife4j-openapi3-jakarta-spring-boot-starter-4.3.0.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-core\4.3.0\knife4j-core-4.3.0.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-openapi3-ui\4.3.0\knife4j-openapi3-ui-4.3.0.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\2.0.4\springdoc-openapi-starter-webmvc-ui-2.0.4.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-webmvc-api\2.0.4\springdoc-openapi-starter-webmvc-api-2.0.4.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-common\2.0.4\springdoc-openapi-starter-common-2.0.4.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-core-jakarta\2.2.8\swagger-core-jakarta-2.2.8.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-annotations-jakarta\2.2.8\swagger-annotations-jakarta-2.2.8.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-models-jakarta\2.2.8\swagger-models-jakarta-2.2.8.jar;D:\maven3.9.11-repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.15.4\jackson-dataformat-yaml-2.15.4.jar;D:\maven3.9.11-repository\org\webjars\swagger-ui\4.18.1\swagger-ui-4.18.1.jar;D:\maven3.9.11-repository\org\webjars\webjars-locator-core\0.55\webjars-locator-core-0.55.jar;D:\maven3.9.11-repository\io\github\classgraph\classgraph\4.8.149\classgraph-4.8.149.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-open-ai-spring-boot-starter\1.0.0-beta3\langchain4j-open-ai-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-open-ai\1.0.0-beta3\langchain4j-open-ai-1.0.0-beta3.jar;D:\maven3.9.11-repository\com\knuddels\jtokkit\1.1.0\jtokkit-1.1.0.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-http-client-spring-restclient\1.0.0-beta3\langchain4j-http-client-spring-restclient-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-http-client\1.0.0-beta3\langchain4j-http-client-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-ollama-spring-boot-starter\1.0.0-beta3\langchain4j-ollama-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-ollama\1.0.0-beta3\langchain4j-ollama-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-community-dashscope-spring-boot-starter\1.0.0-beta3\langchain4j-community-dashscope-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-community-dashscope\1.0.0-beta3\langchain4j-community-dashscope-1.0.0-beta3.jar;D:\maven3.9.11-repository\com\alibaba\dashscope-sdk-java\2.18.5\dashscope-sdk-java-2.18.5.jar;D:\maven3.9.11-repository\io\reactivex\rxjava2\rxjava\2.2.21\rxjava-2.2.21.jar;D:\maven3.9.11-repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;D:\maven3.9.11-repository\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;D:\maven3.9.11-repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.9.24\kotlin-stdlib-jdk8-1.9.24.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib\1.9.24\kotlin-stdlib-1.9.24.jar;D:\maven3.9.11-repository\org\jetbrains\annotations\13.0\annotations-13.0.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.9.24\kotlin-stdlib-jdk7-1.9.24.jar;D:\maven3.9.11-repository\com\squareup\okio\okio\3.6.0\okio-3.6.0.jar;D:\maven3.9.11-repository\com\squareup\okio\okio-jvm\3.6.0\okio-jvm-3.6.0.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-common\1.9.24\kotlin-stdlib-common-1.9.24.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\logging-interceptor\4.12.0\logging-interceptor-4.12.0.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\okhttp-sse\4.12.0\okhttp-sse-4.12.0.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\okhttp\4.12.0\okhttp-4.12.0.jar;D:\maven3.9.11-repository\com\github\victools\jsonschema-generator\4.31.1\jsonschema-generator-4.31.1.jar;D:\maven3.9.11-repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;D:\maven3.9.11-repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;D:\maven3.9.11-repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-spring-boot-starter\1.0.0-beta3\langchain4j-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j\1.0.0-beta3\langchain4j-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\apache\opennlp\opennlp-tools\1.9.4\opennlp-tools-1.9.4.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-data-mongodb\3.2.6\spring-boot-starter-data-mongodb-3.2.6.jar;D:\maven3.9.11-repository\org\mongodb\mongodb-driver-sync\4.11.2\mongodb-driver-sync-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\bson\4.11.2\bson-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\mongodb-driver-core\4.11.2\mongodb-driver-core-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\bson-record-codec\4.11.2\bson-record-codec-4.11.2.jar;D:\maven3.9.11-repository\org\springframework\data\spring-data-mongodb\4.2.6\spring-data-mongodb-4.2.6.jar;D:\maven3.9.11-repository\org\springframework\spring-tx\6.1.8\spring-tx-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\data\spring-data-commons\3.2.6\spring-data-commons-3.2.6.jar;D:\maven3.9.11-repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.11\mybatis-plus-spring-boot3-starter-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus\3.5.11\mybatis-plus-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-core\3.5.11\mybatis-plus-core-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-annotation\3.5.11\mybatis-plus-annotation-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring\3.5.11\mybatis-plus-spring-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-extension\3.5.11\mybatis-plus-extension-3.5.11.jar;D:\maven3.9.11-repository\org\mybatis\mybatis\3.5.19\mybatis-3.5.19.jar;D:\maven3.9.11-repository\org\mybatis\mybatis-spring\3.0.4\mybatis-spring-3.0.4.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.11\mybatis-plus-spring-boot-autoconfigure-3.5.11.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-autoconfigure\3.2.6\spring-boot-autoconfigure-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.6\spring-boot-starter-jdbc-3.2.6.jar;D:\maven3.9.11-repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;D:\maven3.9.11-repository\org\springframework\spring-jdbc\6.1.8\spring-jdbc-6.1.8.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-document-parser-apache-pdfbox\1.0.0-beta3\langchain4j-document-parser-apache-pdfbox-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-core\1.0.0-beta3\langchain4j-core-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\pdfbox\2.0.32\pdfbox-2.0.32.jar;D:\maven3.9.11-repository\org\apache\pdfbox\fontbox\2.0.32\fontbox-2.0.32.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-easy-rag\1.0.0-beta3\langchain4j-easy-rag-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-document-parser-apache-tika\1.0.0-beta3\langchain4j-document-parser-apache-tika-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\apache\tika\tika-core\3.0.0\tika-core-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parsers-standard-package\3.0.0\tika-parsers-standard-package-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-apple-module\3.0.0\tika-parser-apple-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-zip-commons\3.0.0\tika-parser-zip-commons-3.0.0.jar;D:\maven3.9.11-repository\com\googlecode\plist\dd-plist\1.28\dd-plist-1.28.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-audiovideo-module\3.0.0\tika-parser-audiovideo-module-3.0.0.jar;D:\maven3.9.11-repository\com\drewnoakes\metadata-extractor\2.19.0\metadata-extractor-2.19.0.jar;D:\maven3.9.11-repository\com\adobe\xmp\xmpcore\6.1.11\xmpcore-6.1.11.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-cad-module\3.0.0\tika-parser-cad-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-code-module\3.0.0\tika-parser-code-module-3.0.0.jar;D:\maven3.9.11-repository\org\codelibs\jhighlight\1.1.0\jhighlight-1.1.0.jar;D:\maven3.9.11-repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;D:\maven3.9.11-repository\com\epam\parso\2.0.14\parso-2.0.14.jar;D:\maven3.9.11-repository\org\tallison\jmatio\1.5\jmatio-1.5.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-crypto-module\3.0.0\tika-parser-crypto-module-3.0.0.jar;D:\maven3.9.11-repository\org\bouncycastle\bcjmail-jdk18on\1.78.1\bcjmail-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcutil-jdk18on\1.78.1\bcutil-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcpkix-jdk18on\1.78.1\bcpkix-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-digest-commons\3.0.0\tika-parser-digest-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-font-module\3.0.0\tika-parser-font-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-html-module\3.0.0\tika-parser-html-module-3.0.0.jar;D:\maven3.9.11-repository\org\jsoup\jsoup\1.18.1\jsoup-1.18.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-image-module\3.0.0\tika-parser-image-module-3.0.0.jar;D:\maven3.9.11-repository\com\github\jai-imageio\jai-imageio-core\1.4.0\jai-imageio-core-1.4.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\jbig2-imageio\3.0.4\jbig2-imageio-3.0.4.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-mail-module\3.0.0\tika-parser-mail-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-mail-commons\3.0.0\tika-parser-mail-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\james\apache-mime4j-core\0.8.11\apache-mime4j-core-0.8.11.jar;D:\maven3.9.11-repository\org\apache\james\apache-mime4j-dom\0.8.11\apache-mime4j-dom-0.8.11.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-microsoft-module\3.0.0\tika-parser-microsoft-module-3.0.0.jar;D:\maven3.9.11-repository\com\pff\java-libpst\0.9.3\java-libpst-0.9.3.jar;D:\maven3.9.11-repository\org\apache\poi\poi\5.3.0\poi-5.3.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;D:\maven3.9.11-repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;D:\maven3.9.11-repository\org\apache\poi\poi-scratchpad\5.3.0\poi-scratchpad-5.3.0.jar;D:\maven3.9.11-repository\org\apache\poi\poi-ooxml\5.3.0\poi-ooxml-5.3.0.jar;D:\maven3.9.11-repository\org\apache\poi\poi-ooxml-lite\5.3.0\poi-ooxml-lite-5.3.0.jar;D:\maven3.9.11-repository\org\apache\xmlbeans\xmlbeans\5.2.1\xmlbeans-5.2.1.jar;D:\maven3.9.11-repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;D:\maven3.9.11-repository\com\healthmarketscience\jackcess\jackcess\4.0.7\jackcess-4.0.7.jar;D:\maven3.9.11-repository\com\healthmarketscience\jackcess\jackcess-encrypt\4.0.2\jackcess-encrypt-4.0.2.jar;D:\maven3.9.11-repository\org\slf4j\jcl-over-slf4j\2.0.13\jcl-over-slf4j-2.0.13.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-miscoffice-module\3.0.0\tika-parser-miscoffice-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;D:\maven3.9.11-repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;D:\maven3.9.11-repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-news-module\3.0.0\tika-parser-news-module-3.0.0.jar;D:\maven3.9.11-repository\com\rometools\rome\2.1.0\rome-2.1.0.jar;D:\maven3.9.11-repository\com\rometools\rome-utils\2.1.0\rome-utils-2.1.0.jar;D:\maven3.9.11-repository\org\jdom\jdom2\2.0.6.1\jdom2-2.0.6.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-ocr-module\3.0.0\tika-parser-ocr-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-pdf-module\3.0.0\tika-parser-pdf-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\pdfbox-tools\3.0.3\pdfbox-tools-3.0.3.jar;D:\maven3.9.11-repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;D:\maven3.9.11-repository\org\apache\pdfbox\jempbox\1.8.17\jempbox-1.8.17.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-pkg-module\3.0.0\tika-parser-pkg-module-3.0.0.jar;D:\maven3.9.11-repository\org\tukaani\xz\1.10\xz-1.10.jar;D:\maven3.9.11-repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;D:\maven3.9.11-repository\com\github\junrar\junrar\7.5.5\junrar-7.5.5.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-text-module\3.0.0\tika-parser-text-module-3.0.0.jar;D:\maven3.9.11-repository\com\github\albfernandez\juniversalchardet\2.5.0\juniversalchardet-2.5.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-csv\1.12.0\commons-csv-1.12.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-webarchive-module\3.0.0\tika-parser-webarchive-module-3.0.0.jar;D:\maven3.9.11-repository\org\netpreserve\jwarc\0.30.0\jwarc-0.30.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-xml-module\3.0.0\tika-parser-xml-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-xmp-commons\3.0.0\tika-parser-xmp-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\xmpbox\3.0.3\xmpbox-3.0.3.jar;D:\maven3.9.11-repository\org\gagravarr\vorbis-java-tika\0.8\vorbis-java-tika-0.8.jar;D:\maven3.9.11-repository\org\gagravarr\vorbis-java-core\0.8\vorbis-java-core-0.8.jar;D:\maven3.9.11-repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;D:\maven3.9.11-repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;D:\maven3.9.11-repository\commons-logging\commons-logging\1.3.4\commons-logging-1.3.4.jar;D:\maven3.9.11-repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;D:\maven3.9.11-repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcprov-jdk18on\1.79\bcprov-jdk18on-1.79.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-embeddings-bge-small-en-v15-q\1.0.0-beta3\langchain4j-embeddings-bge-small-en-v15-q-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-embeddings\1.0.0-beta3\langchain4j-embeddings-1.0.0-beta3.jar;D:\maven3.9.11-repository\ai\djl\api\0.31.1\api-0.31.1.jar;D:\maven3.9.11-repository\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\maven3.9.11-repository\ai\djl\huggingface\tokenizers\0.31.1\tokenizers-0.31.1.jar;D:\maven3.9.11-repository\com\microsoft\onnxruntime\onnxruntime\1.18.0\onnxruntime-1.18.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Hong_Kong"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.boot.library.path" value="D:\software\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Temp\surefire9061107200410425978\surefirebooter-20260608161817884_3.jar D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Temp\surefire9061107200410425978 2026-06-08T16-18-10_155-jvmRun1 surefire-20260608161817884_1tmp surefire_0-20260608161817884_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\dev\java-ai-langchain4j\target\test-classes;D:\dev\java-ai-langchain4j\target\classes;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-web\3.2.6\spring-boot-starter-web-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter\3.2.6\spring-boot-starter-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot\3.2.6\spring-boot-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-logging\3.2.6\spring-boot-starter-logging-3.2.6.jar;D:\maven3.9.11-repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;D:\maven3.9.11-repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;D:\maven3.9.11-repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;D:\maven3.9.11-repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;D:\maven3.9.11-repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-json\3.2.6\spring-boot-starter-json-3.2.6.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.6\spring-boot-starter-tomcat-3.2.6.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.24\tomcat-embed-core-10.1.24.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.24\tomcat-embed-el-10.1.24.jar;D:\maven3.9.11-repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.24\tomcat-embed-websocket-10.1.24.jar;D:\maven3.9.11-repository\org\springframework\spring-web\6.1.8\spring-web-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-beans\6.1.8\spring-beans-6.1.8.jar;D:\maven3.9.11-repository\io\micrometer\micrometer-observation\1.12.6\micrometer-observation-1.12.6.jar;D:\maven3.9.11-repository\io\micrometer\micrometer-commons\1.12.6\micrometer-commons-1.12.6.jar;D:\maven3.9.11-repository\org\springframework\spring-webmvc\6.1.8\spring-webmvc-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-aop\6.1.8\spring-aop-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-context\6.1.8\spring-context-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-expression\6.1.8\spring-expression-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-test\3.2.6\spring-boot-starter-test-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-test\3.2.6\spring-boot-test-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.6\spring-boot-test-autoconfigure-3.2.6.jar;D:\maven3.9.11-repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;D:\maven3.9.11-repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;D:\maven3.9.11-repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;D:\maven3.9.11-repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;D:\maven3.9.11-repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;D:\maven3.9.11-repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;D:\maven3.9.11-repository\org\ow2\asm\asm\9.6\asm-9.6.jar;D:\maven3.9.11-repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;D:\maven3.9.11-repository\net\bytebuddy\byte-buddy\1.14.16\byte-buddy-1.14.16.jar;D:\maven3.9.11-repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;D:\maven3.9.11-repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;D:\maven3.9.11-repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;D:\maven3.9.11-repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;D:\maven3.9.11-repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;D:\maven3.9.11-repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;D:\maven3.9.11-repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;D:\maven3.9.11-repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;D:\maven3.9.11-repository\net\bytebuddy\byte-buddy-agent\1.14.16\byte-buddy-agent-1.14.16.jar;D:\maven3.9.11-repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;D:\maven3.9.11-repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;D:\maven3.9.11-repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;D:\maven3.9.11-repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;D:\maven3.9.11-repository\org\springframework\spring-core\6.1.8\spring-core-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-jcl\6.1.8\spring-jcl-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\spring-test\6.1.8\spring-test-6.1.8.jar;D:\maven3.9.11-repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-openapi3-jakarta-spring-boot-starter\4.3.0\knife4j-openapi3-jakarta-spring-boot-starter-4.3.0.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-core\4.3.0\knife4j-core-4.3.0.jar;D:\maven3.9.11-repository\com\github\xiaoymin\knife4j-openapi3-ui\4.3.0\knife4j-openapi3-ui-4.3.0.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-webmvc-ui\2.0.4\springdoc-openapi-starter-webmvc-ui-2.0.4.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-webmvc-api\2.0.4\springdoc-openapi-starter-webmvc-api-2.0.4.jar;D:\maven3.9.11-repository\org\springdoc\springdoc-openapi-starter-common\2.0.4\springdoc-openapi-starter-common-2.0.4.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-core-jakarta\2.2.8\swagger-core-jakarta-2.2.8.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-annotations-jakarta\2.2.8\swagger-annotations-jakarta-2.2.8.jar;D:\maven3.9.11-repository\io\swagger\core\v3\swagger-models-jakarta\2.2.8\swagger-models-jakarta-2.2.8.jar;D:\maven3.9.11-repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;D:\maven3.9.11-repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.15.4\jackson-dataformat-yaml-2.15.4.jar;D:\maven3.9.11-repository\org\webjars\swagger-ui\4.18.1\swagger-ui-4.18.1.jar;D:\maven3.9.11-repository\org\webjars\webjars-locator-core\0.55\webjars-locator-core-0.55.jar;D:\maven3.9.11-repository\io\github\classgraph\classgraph\4.8.149\classgraph-4.8.149.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-open-ai-spring-boot-starter\1.0.0-beta3\langchain4j-open-ai-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-open-ai\1.0.0-beta3\langchain4j-open-ai-1.0.0-beta3.jar;D:\maven3.9.11-repository\com\knuddels\jtokkit\1.1.0\jtokkit-1.1.0.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-http-client-spring-restclient\1.0.0-beta3\langchain4j-http-client-spring-restclient-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-http-client\1.0.0-beta3\langchain4j-http-client-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-ollama-spring-boot-starter\1.0.0-beta3\langchain4j-ollama-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-ollama\1.0.0-beta3\langchain4j-ollama-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-community-dashscope-spring-boot-starter\1.0.0-beta3\langchain4j-community-dashscope-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-community-dashscope\1.0.0-beta3\langchain4j-community-dashscope-1.0.0-beta3.jar;D:\maven3.9.11-repository\com\alibaba\dashscope-sdk-java\2.18.5\dashscope-sdk-java-2.18.5.jar;D:\maven3.9.11-repository\io\reactivex\rxjava2\rxjava\2.2.21\rxjava-2.2.21.jar;D:\maven3.9.11-repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;D:\maven3.9.11-repository\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;D:\maven3.9.11-repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.9.24\kotlin-stdlib-jdk8-1.9.24.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib\1.9.24\kotlin-stdlib-1.9.24.jar;D:\maven3.9.11-repository\org\jetbrains\annotations\13.0\annotations-13.0.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.9.24\kotlin-stdlib-jdk7-1.9.24.jar;D:\maven3.9.11-repository\com\squareup\okio\okio\3.6.0\okio-3.6.0.jar;D:\maven3.9.11-repository\com\squareup\okio\okio-jvm\3.6.0\okio-jvm-3.6.0.jar;D:\maven3.9.11-repository\org\jetbrains\kotlin\kotlin-stdlib-common\1.9.24\kotlin-stdlib-common-1.9.24.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\logging-interceptor\4.12.0\logging-interceptor-4.12.0.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\okhttp-sse\4.12.0\okhttp-sse-4.12.0.jar;D:\maven3.9.11-repository\com\squareup\okhttp3\okhttp\4.12.0\okhttp-4.12.0.jar;D:\maven3.9.11-repository\com\github\victools\jsonschema-generator\4.31.1\jsonschema-generator-4.31.1.jar;D:\maven3.9.11-repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;D:\maven3.9.11-repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;D:\maven3.9.11-repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-spring-boot-starter\1.0.0-beta3\langchain4j-spring-boot-starter-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j\1.0.0-beta3\langchain4j-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\apache\opennlp\opennlp-tools\1.9.4\opennlp-tools-1.9.4.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-data-mongodb\3.2.6\spring-boot-starter-data-mongodb-3.2.6.jar;D:\maven3.9.11-repository\org\mongodb\mongodb-driver-sync\4.11.2\mongodb-driver-sync-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\bson\4.11.2\bson-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\mongodb-driver-core\4.11.2\mongodb-driver-core-4.11.2.jar;D:\maven3.9.11-repository\org\mongodb\bson-record-codec\4.11.2\bson-record-codec-4.11.2.jar;D:\maven3.9.11-repository\org\springframework\data\spring-data-mongodb\4.2.6\spring-data-mongodb-4.2.6.jar;D:\maven3.9.11-repository\org\springframework\spring-tx\6.1.8\spring-tx-6.1.8.jar;D:\maven3.9.11-repository\org\springframework\data\spring-data-commons\3.2.6\spring-data-commons-3.2.6.jar;D:\maven3.9.11-repository\com\mysql\mysql-connector-j\8.3.0\mysql-connector-j-8.3.0.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring-boot3-starter\3.5.11\mybatis-plus-spring-boot3-starter-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus\3.5.11\mybatis-plus-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-core\3.5.11\mybatis-plus-core-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-annotation\3.5.11\mybatis-plus-annotation-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring\3.5.11\mybatis-plus-spring-3.5.11.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-extension\3.5.11\mybatis-plus-extension-3.5.11.jar;D:\maven3.9.11-repository\org\mybatis\mybatis\3.5.19\mybatis-3.5.19.jar;D:\maven3.9.11-repository\org\mybatis\mybatis-spring\3.0.4\mybatis-spring-3.0.4.jar;D:\maven3.9.11-repository\com\baomidou\mybatis-plus-spring-boot-autoconfigure\3.5.11\mybatis-plus-spring-boot-autoconfigure-3.5.11.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-autoconfigure\3.2.6\spring-boot-autoconfigure-3.2.6.jar;D:\maven3.9.11-repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.6\spring-boot-starter-jdbc-3.2.6.jar;D:\maven3.9.11-repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;D:\maven3.9.11-repository\org\springframework\spring-jdbc\6.1.8\spring-jdbc-6.1.8.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-document-parser-apache-pdfbox\1.0.0-beta3\langchain4j-document-parser-apache-pdfbox-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-core\1.0.0-beta3\langchain4j-core-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\pdfbox\2.0.32\pdfbox-2.0.32.jar;D:\maven3.9.11-repository\org\apache\pdfbox\fontbox\2.0.32\fontbox-2.0.32.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-easy-rag\1.0.0-beta3\langchain4j-easy-rag-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-document-parser-apache-tika\1.0.0-beta3\langchain4j-document-parser-apache-tika-1.0.0-beta3.jar;D:\maven3.9.11-repository\org\apache\tika\tika-core\3.0.0\tika-core-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parsers-standard-package\3.0.0\tika-parsers-standard-package-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-apple-module\3.0.0\tika-parser-apple-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-zip-commons\3.0.0\tika-parser-zip-commons-3.0.0.jar;D:\maven3.9.11-repository\com\googlecode\plist\dd-plist\1.28\dd-plist-1.28.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-audiovideo-module\3.0.0\tika-parser-audiovideo-module-3.0.0.jar;D:\maven3.9.11-repository\com\drewnoakes\metadata-extractor\2.19.0\metadata-extractor-2.19.0.jar;D:\maven3.9.11-repository\com\adobe\xmp\xmpcore\6.1.11\xmpcore-6.1.11.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-cad-module\3.0.0\tika-parser-cad-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-code-module\3.0.0\tika-parser-code-module-3.0.0.jar;D:\maven3.9.11-repository\org\codelibs\jhighlight\1.1.0\jhighlight-1.1.0.jar;D:\maven3.9.11-repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;D:\maven3.9.11-repository\com\epam\parso\2.0.14\parso-2.0.14.jar;D:\maven3.9.11-repository\org\tallison\jmatio\1.5\jmatio-1.5.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-crypto-module\3.0.0\tika-parser-crypto-module-3.0.0.jar;D:\maven3.9.11-repository\org\bouncycastle\bcjmail-jdk18on\1.78.1\bcjmail-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcutil-jdk18on\1.78.1\bcutil-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcpkix-jdk18on\1.78.1\bcpkix-jdk18on-1.78.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-digest-commons\3.0.0\tika-parser-digest-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-font-module\3.0.0\tika-parser-font-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-html-module\3.0.0\tika-parser-html-module-3.0.0.jar;D:\maven3.9.11-repository\org\jsoup\jsoup\1.18.1\jsoup-1.18.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-image-module\3.0.0\tika-parser-image-module-3.0.0.jar;D:\maven3.9.11-repository\com\github\jai-imageio\jai-imageio-core\1.4.0\jai-imageio-core-1.4.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\jbig2-imageio\3.0.4\jbig2-imageio-3.0.4.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-mail-module\3.0.0\tika-parser-mail-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-mail-commons\3.0.0\tika-parser-mail-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\james\apache-mime4j-core\0.8.11\apache-mime4j-core-0.8.11.jar;D:\maven3.9.11-repository\org\apache\james\apache-mime4j-dom\0.8.11\apache-mime4j-dom-0.8.11.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-microsoft-module\3.0.0\tika-parser-microsoft-module-3.0.0.jar;D:\maven3.9.11-repository\com\pff\java-libpst\0.9.3\java-libpst-0.9.3.jar;D:\maven3.9.11-repository\org\apache\poi\poi\5.3.0\poi-5.3.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;D:\maven3.9.11-repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;D:\maven3.9.11-repository\org\apache\poi\poi-scratchpad\5.3.0\poi-scratchpad-5.3.0.jar;D:\maven3.9.11-repository\org\apache\poi\poi-ooxml\5.3.0\poi-ooxml-5.3.0.jar;D:\maven3.9.11-repository\org\apache\poi\poi-ooxml-lite\5.3.0\poi-ooxml-lite-5.3.0.jar;D:\maven3.9.11-repository\org\apache\xmlbeans\xmlbeans\5.2.1\xmlbeans-5.2.1.jar;D:\maven3.9.11-repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;D:\maven3.9.11-repository\com\healthmarketscience\jackcess\jackcess\4.0.7\jackcess-4.0.7.jar;D:\maven3.9.11-repository\com\healthmarketscience\jackcess\jackcess-encrypt\4.0.2\jackcess-encrypt-4.0.2.jar;D:\maven3.9.11-repository\org\slf4j\jcl-over-slf4j\2.0.13\jcl-over-slf4j-2.0.13.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-miscoffice-module\3.0.0\tika-parser-miscoffice-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;D:\maven3.9.11-repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;D:\maven3.9.11-repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;D:\maven3.9.11-repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-news-module\3.0.0\tika-parser-news-module-3.0.0.jar;D:\maven3.9.11-repository\com\rometools\rome\2.1.0\rome-2.1.0.jar;D:\maven3.9.11-repository\com\rometools\rome-utils\2.1.0\rome-utils-2.1.0.jar;D:\maven3.9.11-repository\org\jdom\jdom2\2.0.6.1\jdom2-2.0.6.1.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-ocr-module\3.0.0\tika-parser-ocr-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-pdf-module\3.0.0\tika-parser-pdf-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\pdfbox-tools\3.0.3\pdfbox-tools-3.0.3.jar;D:\maven3.9.11-repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;D:\maven3.9.11-repository\org\apache\pdfbox\jempbox\1.8.17\jempbox-1.8.17.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-pkg-module\3.0.0\tika-parser-pkg-module-3.0.0.jar;D:\maven3.9.11-repository\org\tukaani\xz\1.10\xz-1.10.jar;D:\maven3.9.11-repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;D:\maven3.9.11-repository\com\github\junrar\junrar\7.5.5\junrar-7.5.5.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-text-module\3.0.0\tika-parser-text-module-3.0.0.jar;D:\maven3.9.11-repository\com\github\albfernandez\juniversalchardet\2.5.0\juniversalchardet-2.5.0.jar;D:\maven3.9.11-repository\org\apache\commons\commons-csv\1.12.0\commons-csv-1.12.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-webarchive-module\3.0.0\tika-parser-webarchive-module-3.0.0.jar;D:\maven3.9.11-repository\org\netpreserve\jwarc\0.30.0\jwarc-0.30.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-xml-module\3.0.0\tika-parser-xml-module-3.0.0.jar;D:\maven3.9.11-repository\org\apache\tika\tika-parser-xmp-commons\3.0.0\tika-parser-xmp-commons-3.0.0.jar;D:\maven3.9.11-repository\org\apache\pdfbox\xmpbox\3.0.3\xmpbox-3.0.3.jar;D:\maven3.9.11-repository\org\gagravarr\vorbis-java-tika\0.8\vorbis-java-tika-0.8.jar;D:\maven3.9.11-repository\org\gagravarr\vorbis-java-core\0.8\vorbis-java-core-0.8.jar;D:\maven3.9.11-repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;D:\maven3.9.11-repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;D:\maven3.9.11-repository\commons-logging\commons-logging\1.3.4\commons-logging-1.3.4.jar;D:\maven3.9.11-repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;D:\maven3.9.11-repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;D:\maven3.9.11-repository\org\bouncycastle\bcprov-jdk18on\1.79\bcprov-jdk18on-1.79.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-embeddings-bge-small-en-v15-q\1.0.0-beta3\langchain4j-embeddings-bge-small-en-v15-q-1.0.0-beta3.jar;D:\maven3.9.11-repository\dev\langchain4j\langchain4j-embeddings\1.0.0-beta3\langchain4j-embeddings-1.0.0-beta3.jar;D:\maven3.9.11-repository\ai\djl\api\0.31.1\api-0.31.1.jar;D:\maven3.9.11-repository\net\java\dev\jna\jna\5.14.0\jna-5.14.0.jar;D:\maven3.9.11-repository\ai\djl\huggingface\tokenizers\0.31.1\tokenizers-0.31.1.jar;D:\maven3.9.11-repository\com\microsoft\onnxruntime\onnxruntime\1.18.0\onnxruntime-1.18.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="D:\Users\lixun.cao.QUNARSERVERS"/>
+    <property name="user.language" value="zh"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="D:\software\Java\jdk-17"/>
+    <property name="javax.accessibility.assistive_technologies" value="com.sun.java.accessibility.AccessBridge"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\dev\java-ai-langchain4j"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="GBK"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="javax.accessibility.screen_magnifier_present" value="true"/>
+    <property name="surefire.real.class.path" value="D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Temp\surefire9061107200410425978\surefirebooter-20260608161817884_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.19+9-LTS-183"/>
+    <property name="user.name" value="lixun.cao"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="GBK"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="D:\maven3.9.11-repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="17.0.19"/>
+    <property name="user.dir" value="D:\dev\java-ai-langchain4j"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="9360"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="GBK"/>
+    <property name="native.encoding" value="GBK"/>
+    <property name="java.library.path" value="D:\software\Java\jdk-17\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\YunShu\utils;D:\software\VMware-workstation\bin\;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\Enterprise Vault\EVClient\x64\;C:\Program Files (x86)\LSA\bin\;D:\software\Git\bin\;D:\software\Go\bin\;D:\software\Java\jdk-17\bin\;D:\software\Jenkins\bin\;D:\software\Python314\;D:\software\apache-maven-3.9.11\bin\;C:\Program Files\dotnet\;D:\mingw64\bin;D:\software\Python310\Scripts;D:\software\miniconda3;D:\software\miniconda3\Library\bin;D:\software\miniconda3\Scripts;C:\Program Files\Docker\Docker\resources\bin;D:\codexshim\.local\bin;D:\software\nodejs\;D:\software\helm\windows-amd64;D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Microsoft\WindowsApps;D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Programs\Microsoft VS Code\bin;D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Python\bin;d:\GoLand 2024.2.5\bin;;D:\Users\lixun.cao.QUNARSERVERS\AppData\Roaming\npm;D:\Users\lixun.cao.QUNARSERVERS\AppData\Local\Programs\Ollama;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.19+9-LTS-183"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testReadDocument" classname="com.qunar.java.ai.langchain4j.RAGTest" time="0.025">
+    <system-out><![CDATA[2026-06-08T16:23:37.588+08:00  INFO 9360 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.qunar.java.ai.langchain4j.RAGTest]: RAGTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-08T16:23:37.589+08:00  INFO 9360 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.qunar.java.ai.langchain4j.XiaozhiApp for test class com.qunar.java.ai.langchain4j.RAGTest
+------
+Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=人工智能.md} }
+# 人工智能：从计算逻辑到社会变革的深度演进
+
+## 一、人工智能的技术溯源与发展脉络
+
+人工智能的思想萌芽可追溯至古希腊时期，哲学家亚里士多德提出的 “三段论” 逻辑体系，为后世符号逻辑的发展奠定了基础。1950 年，艾伦・图灵在《计算机器与智能》中提出 “图灵测试”，首次为人工智能的定义提供了可操作的标准，标志着现代人工智能研究的开端。1956 年夏季，达特茅斯学院的历史性会议上，约翰・麦卡锡正式提出 “人工智能”（Artificial Intelligence, AI）这一术语，一群学者围绕 “如何用机器模拟人类智能” 展开讨论，形成了符号主义、连接主义和行为主义三大早期研究流派。
+
+**符号主义学派**以数理逻辑为核心，认为智能可以通过符号系统的规则推理实现。典型代表是纽厄尔和西蒙开发的 “逻辑理论家”（Logic Theorist）程序，成功证明了罗素《数学原理》中的部分定理。**连接主义学派**受神经科学启发，专注于神经网络模型的研究。1958 年，弗兰克・罗森布拉特提出感知机（Perceptron），虽然单层感知机存在线性不可分的局限，但为深度学习的发展埋下了伏笔。**行为主义学派**强调智能体与环境的交互，代表人物布鲁克斯提出 “包容架构”（Subsumption Architecture），其开发的机器人 “艾伦” 通过分层控制实现复杂行为，无需符号推理。
+
+20 世纪 70 年代至 80 年代，人工智能经历了两次 “寒冬”。第一次源于计算能力的限制与符号系统的脆弱性，如肖特利夫开发的医疗诊断系统 MYCIN 虽在特定领域表现出色，但难以应对复杂真实环境；第二次则因神经网络研究陷入瓶颈，明斯基在《感知机》中指出其理论缺陷，导致相关研究经费锐减。直到 1986 年，鲁梅尔哈特和欣顿提出反向传播（Backpropagation）算法，解决了多层神经网络训练的难题，连接主义重新崛起。
+
+进入 21 世纪，大数据与云计算的普及为人工智能提供了新的发展动能。2012 年，欣顿团队在 ImageNet 图像识别竞赛中使用深度卷积神经网络（AlexNet），将错误率从 26% 降至 15%，引发了深度学习的热潮。此后，循环神经网络（RNN）、长短时记忆网络（LSTM）、Transformer 架构等相继问世，推动自然语言处理、计算机视觉等领域实现跨越式发展。例如，OpenAI 开发的 GPT 系列模型，从 GPT-1（2018）的 1.17 亿参数到 GPT-4（2023）的超万亿参数，展现了深度学习在语言理解与生成上的惊人潜力。
+
+## 二、人工智能的多元应用场景与产业变革
+
+人工智能正以颠覆性力量重塑各个行业，其应用场景呈现出爆发式增长的态势。
+
+**医疗健康领域**，AI 在医学影像分析、药物研发和个性化治疗中发挥关键作用。谷歌旗下的 DeepMind 开发的 AlphaFold2，成功破解了困扰生物学 50 年的蛋白质折叠难题，加速了新药研发进程；联影智能的 uAI 系统可对 CT、MRI 影像进行自动病灶检测，辅助医生将诊断效率提升 30% 以上。在疫情期间，AI 算法还被用于预测病毒传播路径、优化医疗资源分配，展现了其在公共卫生应急中的价值。
+
+**金融行业**，AI 驱动的智能风控、量化投资和智能客服成为主流趋势。蚂蚁集团的 RiskAI 风控系统，通过实时分析数千万个风险变量，将欺诈交易识别准确率提升至 99.9% 以上；桥水基金的 Pure Alpha 基金利用机器学习模型进行全球宏观经济预测，年化回报率显著高于传统策略。智能客服如京东金融的 “JDD - 智能管家”，日均处理咨询量超百万次，节省人力成本 40%。
+
+**制造业**，AI 与物联网、数字孪生技术结合，推动 “智能制造” 升级。特斯拉的超级工厂采用视觉识别 AI 引导机械臂进行精准焊接，将车身组装误差控制在 0.1 毫米以内；西门子的 MindSphere 平台通过 AI 算法优化生产线排程，使设备综合效率（OEE）提升 15%。预测性维护方面，GE 的 Predix 系统利用振动数据预测风机故障，将非计划停机时间减少 70%。
+
+**交通出行领域**，自动驾驶成为 AI 最受关注的应用之一。Waymo 的第五代自动驾驶系统通过多传感器融合与强化学习，在复杂城市道路累计行驶超 2000 万英里，事故率仅为人类驾驶的 1/10；中国的百度 Apollo 开放平台已吸引超 200 家生态伙伴，在北京、上海等地开展 Robotaxi 商业化试点。智能交通管理方面，杭州的 “城市大脑” 通过 AI 优化红绿灯配时，使主干道通行速度提升 15%。
+
+**教育领域**，AI 催生了自适应学习、智能教学助手等新模式。Knewton 的智能学习平台根据学生答题数据实时调整内容难度，使学习效率提升 40%；科大讯飞的 “智学网” 通过 AI 分析试卷，为教师提供精准学情报告，覆盖全国超 1.5 万所学校。虚拟助教如微软的 “小冰”，可模拟人类教师进行语言教学，具备情感交互与个性化反馈能力。
+
+## 三、人工智能的伦理挑战与社会影响
+
+随着 AI 技术的广泛应用，其带来的伦理问题与社会影响日益凸显，亟需建立跨学科、跨领域的治理框架。
+
+**算法偏见与公平性问题**是首要挑战。亚马逊曾尝试开发 AI 招聘系统，却被发现对女性求职者存在系统性歧视，原因是训练数据中男性简历占比高达 80%；美国 COMPAS 量刑算法被指控对黑人候选人存在偏见，错误率比白人高 45%。这些案例表明，数据采集的偏差与算法设计的缺陷可能加剧社会不平等，需建立数据审核机制与公平性评估标准。
+
+**隐私安全与数据治理**面临严峻考验。AI 模型训练依赖海量数据，人脸识别、智能家居等应用场景中，用户生物特征、行为轨迹等敏感信息存在泄露风险。欧盟《通用数据保护条例》（GDPR）确立的 “被遗忘权” 与 “数据可携带权”，为 AI 的数据使用划定了边界；联邦学习、同态加密等技术的兴起，提供了 “数据不出本地” 的解决方案，如微众银行的联邦学习平台已在金融风控中实现数据隐私保护下的模型共建。
+
+**就业结构与劳动力市场变革**引发广泛关注。世界经济论坛《2023 年未来就业报告》预测，到 2025 年，AI 将创造 9700 万个新岗位，同时取代 8500 万个现有岗位，编程、数据分析等技能需求激增，而行政、客服等重复性岗位面临缩减。各国需加强职业教育与终身学习体系建设，如德国的 “双元制” 职业培训引入 AI 课程，中国推出 “人工智能工程技术人员” 新职业，推动劳动力技能转型。
+
+**人机交互的伦理边界与情感异化风险**不容忽视。社交机器人如 Character.ai 可模拟人类情感交流，用户可能对其产生情感依赖，甚至影响现实人际关系；深度伪造（Deepfake）技术制作的虚假视频，已被用于政治造谣与网络诈骗，2020 年美国众议院通过《深度伪造责任法案》，要求标注 AI 生成内容。如何平衡技术创新与伦理底线，需要哲学、法律、社会学等多学科的共同参与。
+
+## 四、人工智能的未来图景：技术融合与全球治理
+
+展望未来，人工智能将呈现多技术融合、多场景渗透的发展趋势，同时需要全球协同治理以确保其向善发展。
+
+**技术融合方向**，AI 与量子计算、生物技术的结合将开启新的可能性。量子机器学习算法有望突破传统算力限制，如谷歌的 Sycamore 量子计算机已实现对特定优化问题的 “量子霸权”；脑机接口（BCI）与 AI 的融合，如 Neuralink 的植入式设备，可能实现人脑与计算机的直接交互，推动 “增强智能”（Augmented Intelligence）的发展。生物启发式 AI 则模仿生物体的进化机制，如 DeepMind 的 “神经进化” 算法，通过模拟自然选择优化神经网络结构。
+
+**应用场景拓展**，AI 将深入解决全球性挑战。在气候变化领域，微软的 “行星计算机” 整合全球环境数据，通过 AI 模拟碳循环路径，助力碳中和目标；在太空探索中，NASA 的 “火星 2020” 任务使用 AI 驱动的自主导航系统，使毅力号火星车能实时规避障碍，完成复杂探测任务。教育、医疗等公共服务领域，AI 将进一步向偏远地区渗透，如中国的 “智慧乡村” 项目通过 AI 远程诊断系统，提升基层医疗水平。
+
+**全球治理体系构建**成为当务之急。欧盟《人工智能法案》（AI Act）率先对高风险 AI 系统实施分级监管，禁止用于社会评分、实时生物识别监控等应用；联合国教科文组织 2021 年通过《全球人工智能伦理框架》，强调人权、环境与可持续发展的优先性。各国需加强政策协调，建立跨国数据流动机制、技术标准互认体系，如 “二十国集团人工智能治理原则” 提出的 “负责任创新” 理念，为全球合作提供了初步框架。
+
+在这场深刻的科技革命中，人工智能既是工具，也是镜子 —— 它折射出人类的智慧与局限，更考验着我们构建包容性未来的能力。正如图灵在 70 年前的预言：“我们只能看到很短的未来，但可以看到那里有许多事情需要去做。” 面对 AI 带来的机遇与挑战，人类需要以理性为锚，以伦理为帆，在技术创新与社会平衡的航程中，驶向更具人性温度的智能时代。
+
+这段文本涵盖了 AI 的技术史、应用场景、伦理问题及未来展望。若你需要调整主题、补充细节或修改篇幅，请随时告知。
+------
+Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=医院信息.md} }
+医院名称：
+北京协和医院
+
+
+
+医院地址：
+（东单院区）北京市东城区帅府园一号，邮编：100730
+（西单院区）北京市西城区大木仓胡同41号，邮编：100032
+
+
+
+门诊开放时间：
+工作日：8:00 - 17:30
+急诊：24小时开放
+
+
+
+服务热线： 
+（东单院区）010-69151188
+（西单院区）010-69158100
+
+
+
+医院简介：
+北京协和医院是集医疗、教学、科研于一体的现代化综合三级甲等医院，是国家卫生健康委指定的全国疑难重症诊治指导中心，最早承担外宾医疗任务的医院之一，也是高等医学教育和住院医师规范化培训国家级示范基地，临床医学研究和技术创新的国家级核心基地。以学科齐全、技术力量雄厚、特色专科突出、多学科综合优势强大享誉海内外。在国家三级公立医院绩效考核中排名第一。 
+
+
+
+东单院区乘车路线：
+1. 106，108，110，111，116，到东单路口北
+2. 41，104，快到东单路口南
+3. 1，52，728，802，到东单路口西
+4. 10，20，25，37，39，到东单路口东
+5. 103，104，420，803，到新东安市场
+6. 地铁1号线或5号线到东单站，A或B出口向北
+
+
+
+西单院区乘车路线：
+1. 68到辟才胡同东口
+2. 22，46，102，105，109，603，604，626，690，808，826，到西单商场
+3. 1，10，37，52，70，728，802，到西单路口东
+4. 地铁1号线或4号线到西单站，F1或G出口向北 
+
+
+
+东单院区预约号取号地点：
+东院区老门诊楼一层大厅挂号窗口或新门诊楼各楼层挂号/收费窗口取号
+
+
+
+西单院区预约号取号地点：
+西院区门诊楼一层大厅挂号窗口取号
+
+------
+Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=口腔科.md} }
+# 北京协和医口腔科详细介绍：
+
+北京协和医院口腔科历经100余年的发展壮大，已经成为集医疗、教学、科研于一体的国内知名综合医院口腔科室。
+
+科室成立于1922年，洛克菲勒基金会将其定位为：为一流临床医学院校提供服务与支持的口腔医学专业科室。毕业于美国明尼苏达大学牙科学院的Bert Anderson任首任主任，老协和时代曾经有多位毕业于美国一流牙科院校和国内华西口腔医学院的知名专家学者在此工作执教，并开展了一系列与临床医学相关的科学研究。1953年宋儒耀和王巧璋教授夫妇在原有的牙病治疗室的基础上组建了独立的口腔科，并先后担任口腔科主任。宋儒耀教授时任中华口腔科杂志主编，中华医学会口腔科分会主任委员；王巧璋教授、俞家振教授任中华医学会口腔科分会常委、中华口腔科杂志编常委。王巧璋教授提出的 “糖原的内因致龋学说”，1977 年列为中国医学科学重要科研成果。王巧璋教授是中国儿童牙病学和预防牙医学的创始人。先后建立口腔科生化免疫、病理、实验外科、医用激光等实验室，为口腔科后备人才储备打下坚实基础。口腔外科方面：旋髂深动静脉为蒂的游离髂骨瓣移植修复下颌骨、以颞浅动静脉为蒂的颞骨瓣修复下颌骨缺损的研究均属于领先水平。1994年口腔科与哥伦比亚大学合作建立了我国第一个牙种植中心，并首先开展了此方面的临床及基础研究工作。2002年5月以后，随着北京协和医院与邮电总医院的合并，口腔科得到了进一步的发展壮大。
+
+科室现状
+
+随着学科的发展，进一步完善了专业组设置，现设有口腔颌面外科学专业组、牙体牙髓病学专业组、牙周病学专业组、口腔修复学专业组、口腔正畸学专业组，口腔种植学专业组、儿童口腔病学专业组、口腔黏膜病学专业组以及无痛牙科治疗中心。目前的口腔科拥有约60台口腔综合治疗台、12张病床、103名医护人员（包括医生56名、护士42名、技术人员5名）。博士生导师3人，硕士生导师3人。学科人才梯队趋于合理，其中教授和主任医师7人、副教授和副主任医师10人、主治医师27人、住院医师12人。
+
+宿玉成主任任第六届（2018-2022）口腔种植专业委员会主任委员。赵继志主任任第一届（2016-2019）、第三届（2022-至今）口腔激光医学专业委员会主任委员。万阔主任任第二届（2019-2022）镇痛镇静专业委员会主任委员。周炼副主任任第四届（2023-至今）中华口腔医学会唇腭裂专委会副主任委员。
+
+北京协和医院口腔科经过百年发展，在口腔医疗领域取得了显著成就。拥有合理的人才梯队、高精尖的仪器、设备，及精湛的技术和为人民服务的医学人文精神。作为大型综合医院的口腔科，北京协和医院口腔科具有学科专业能力强、综合性强，多学科协作优势明显等特点，可以为患者提供从口腔疾病治疗到全身健康管理的综合服务。
+
+
+
+## 科室地址
+
+东院门诊：东院门诊楼7层。
+
+
+
+
+
+## 专家团队
+
+### 赵继志
+
+口腔医学系主任 主任医师 教授 Professor
+
+擅长 : 口腔颌面部肿瘤、畸形的诊治及整形美容修复 Diagnosis and treatment of oral and maxillofacial tumors, malformations, plastic and cosmetic surgery.
+
+口腔医学系主任 ，教授、主任医师、医学博士。任中华口腔医学会口腔激光医学专委会主委、全科口腔医学专委会常委、颌面外科专委会委员。擅长口腔激光治疗、口腔颌面部肿瘤的诊治及颌面部缺损与畸形的整形与修复，尤其在对伴有全身系统疾病的患者和一些疑难病的诊治上积累了丰富经验，曾任口腔科主任。
+
+详细介绍
+
+赵继志，教授、主任医师、医学博士。1988年毕业于北京医科大学口腔系，1998年获中国协和医科大学医学博士学位。2003～2005年在加拿大不列颠哥伦比亚大学进修学习。兼任中华口腔医学会口腔激光医学专委会主委、全科口腔医学专委会常委、颌面外科专委会委员，《中华口腔医学杂志》、《华西口腔医学杂志》、《中国美容医学杂志》等专业杂志编委。从事口腔颌面外科临床工作近三十年，擅长口腔激光治疗、口腔颌面部肿瘤的诊治及颌面部缺损与畸形的整形与修复，尤其在对伴有全身系统疾病的患者和一些疑难病的诊治上积累了丰富经验。曾任北京协和医院口腔科主任。
+
+
+
+### 赖钦声
+
+主任医师 教授 Professor
+
+擅长 : 口腔颌面部肿瘤、损伤、涎腺疾病、颞下颌关节疾病、口腔颌面部发育畸形 Oral and maxillofacial tumors, trauma, salivary gland diseases, temporomandibular joint diseases, oral and maxillofacial malformations
+
+赖钦声，口腔医学教授，男，1957年毕业于北京医学院口腔医学系本科，1985年被批准为硕士生导师。四十多年来一直从事口腔颌面外科的临床、教学和科研工作，对口腔科学的发展和建设做出了积极的贡献，取得了重要成果。对口腔颌面部肿瘤、损伤、涎腺疾病、颞下颌关节疾病、口腔颌面部发育畸形等的诊断和治疗均有丰富的经验和较高的水平。
+
+详细介绍
+
+赖钦声，口腔学教授，男，1933年12月生，山东省烟台市人。1957年毕业于北京医学院口腔医学系本科，1985年被批准为硕士生导师，四十多年来一直从事口腔颌面外科的临床、教学和科研工作，对口腔科学的发展和建设做出了积极的贡献，取得了重要成果。对口腔颌面部的各种[疾病](http://www.haodf.com/jibing/neike/list.htm)，如[口腔颌面部肿瘤](http://www.haodf.com/jibing/kouqianghemianbuzhongliu.htm)、损伤（上、下颌骨及颧骨[骨折](http://www.haodf.com/jibing/guzhe.htm)）、[涎腺疾病](http://www.haodf.com/jibing/xianxianjibing.htm)（腮腺、颌下腺及舌下腺的[肿瘤](http://www.haodf.com/jibing/zhongliu.htm)和炎症）、颞下颌关节疾病、口腔颌面部发育畸形（唇裂、腭裂等）以及口腔颌面部的后天畸形和缺损等的诊断和治疗均有丰富的经验和较高的水平，做了大量的疑难手术，获得优良效果，挽救了病人的生命，恢复了病人的面容，解除了病人的[心理障碍](http://www.haodf.com/jibing/xinlizhangai.htm)。
+
+
+
+### 万阔
+
+口腔科主任 主任医师 教授 Professor
+
+擅长 : 无痛牙科治疗、牙科恐惧治疗、口腔内科治疗（复杂根管治疗、牙周病治疗） Painless dental treatment, oral endodontics (complex root canal treatment, periodontal disease treatment)
+
+口腔科主任 主任医师 教授 
+
+详细介绍
+
+北京协和医院口腔科主任。1993年毕业于北京大学口腔医学院，1993年毕业至今工作于北京协和医院，现任职主任医师，教授。中华口腔医学会镇静镇痛专业委员会主任委员，中华口腔医学会口腔医学标准工作专家委员会委员，中国医师协会科普分会委员，中国妇幼保健协会口腔保健专业委员会顾问委员，中国口腔医学继续教育杂志编委，北京口腔医学会常务理事，北京口腔医学会镇静镇痛专业委员会主任委员，北京口腔医学会牙体牙髓病专业委员会常务委员，北京口腔医学会口腔急诊专业委员会常务委员。国内最早实施牙科无痛治疗与镇静技术的学者之一，在该领域发表论文27篇，主编专著1部，译著1部，参编教材1部，并主导或参加多个国内诊疗规范和操作指南的制定。于2003年组建了国内第一个系统治疗“牙科恐惧症”的团队，成立“北京协和医院无痛牙科治疗中心”。
+
+------
+Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=神经内科.md} }
+# 北京协和医院神经内科详细介绍：
+
+　　北京协和医院神经内科成立于1921年，历经90余载风雨，已经成为全国久负盛名的神经专科，是国内最早的神经病学专业博士、硕士学位授予点及博士后工作站之一。在处理和解决疑难杂症和重症方面处于国内领先地位 。现拥有11个专业组（临床神经生理、脑电图与癫痫、痴呆与认知障碍、脑血管病、帕金森及运动障碍、神经病理、神经肌肉病、感染与脑脊液细胞学、神经免疫、神经遗传和睡眠），开设9个特色门诊（神经肌肉病门诊、肌张力障碍和肉毒毒素治疗门诊、帕金森病和老年痴呆门诊、癫痫门诊、脑血管病门诊、运动神经元病、重症肌无力门诊、多发性硬化门诊和头痛门诊等），为广大患者提供高水平的医疗服务。连续6年在复旦大学专科声誉排行榜上名列神经内科专科声誉第一名。
+
+　　科室专业设置齐全，技术力量雄厚。临床基本功扎实，总体实力强，特别在处理和解决疑难杂症和重症方面处于国内领先地位，吸引了大量来自全国各地的疑难病患者。科室现有床位90余张，每年门急诊接治患者超过16万人次，住院患者1600余人次。神经内科专科实验室设置齐全，肌电图与脑诱发电位、神经病理、脑电图、经颅超声多普勒、神经生化和免疫、分子生物学实验室均为国内翘楚，为患者诊治提供高水平的实验室辅助检查。
+
+　　重视开展以临床为导向的科学研究，旨在探索创新性诊疗方法，提高临床诊疗水平。研究内容覆盖了神经系统疾病的主要领域，临床与基础研究相辅相成，促进学科水平的提高。近5年来共承担科研课题40余项，其中国家级科研课题20项，合计科研经费超过3000万元。近5年获包括国家科技进步二等奖、中华医学科技进步奖二等奖及多项省部级在内的科研成果奖。 
+
+　　科室承担大量教学任务。承担北京协和医学院八年制医大本科生、研究生、进修医师的教学工作，是北京市住院医师规范培训基地。每年举办5个国家级继续教育学习班，有神经系统疾病高级进展学习班；经颅多普勒超声学习班；肌电图和脑诱发电位学习班；脑电图和癫痫诊疗进展学习班；肌张力障碍诊断治疗学习班等。为全国输送了大量神经内科专科人才。
+
+　　科室现有医生 57人，其中教授11人、副教授17人、主治医生18人、住院医生11人，其中博士生导师7人，硕士生导师8人。现有各级护理人员50人。科室重视人才培养，老一辈知名专家老当益壮，中青年专家年富力强，年轻医师迅速成长。90%的高级教师有在国外学习和进修的经历。现任科室主任崔丽英教授担任现任中华医学会神经病学分会主任委员（第七届）及《中华神经科杂志》主编，并曾担任中华医学会神经病学分会第四届主任委员，科室20人次在中华医学会各专业学组任职，10余人担任多家国内核心期刊杂志副主编及编委。
+
+
+
+## 科室地址
+
+东院门诊：东院门诊楼6层。
+
+
+
+## 专家团队
+
+### 彭斌
+
+副院长 主任医师 教授 博士研究生导师 Professor
+
+擅长 : 神经系统常见病多发病 专业特长：脑血管病及神经系统危重疾病 Common and frequent neurologic diseases, especially cerebrovascular disease and critical patients with neurological diseases.
+
+详细介绍：
+
+彭斌，男，主任医师，教授，神经内科主任，博士研究生导师。
+
+1992年华西医科大学毕业后至北京协和医院神经内科工作至今。曾在澳大利亚悉尼大学乔治国际卫生中心皇家阿尔弗雷德王子医院和美国密歇根大学医学院学习。在神经系统常见病、疑难病的诊治方面具有较丰富的经验。从事脑血管病和神经危重症研究，对脑梗死急性期治疗、脑小血管病、脑出血、颅内动脉狭窄、脑静脉血栓形成及卒中二级预防等有较深入的研究。国内外发表学术论文100余篇。
+
+
+
+### 崔丽英
+
+主任医师 教授 博士研究生导师 Professor
+
+擅长 : 运动神经元病、周围神经病、肌肉病等神经系统的各种疑难杂症 Complex and rare neurological disorders such as motor neuron disease, peripheral neuropathy, and myopathy, etc.
+
+详细介绍：
+
+崔丽英，曾任神经内科主任。中华医学会神经病学分会主任委员,全国肌电图和临床神经电生理学组名誉组长，国际临床神经电生理联盟（IFCN）执委。中国医师协会神经内科分会副会长，北京医师协会神经病学分会会长。北京医学会神经病学分会前任主任委员。中华神经科杂志总编，中华医学英文版和协和杂志等六个杂志副主编等。曾获第九届“吴阶平-保罗·杨森药学研究奖”—神经病学专业一等奖。卫生部突贡中青年专家，北京市教育工会“教育先锋”，北京市有突出贡献的科学、技术、管理人才。北京市高等学校教学名师奖等荣誉。
+
+主要从事运动神经元病、神经肌肉病和神经系统各种疑难杂症的诊治和临床神经电生理的应用和研究。国内外发表学术论文500余篇，著书20余本。
+
+
+
+### 朱以诚
+
+神经内科主任 神经病学系主任 主任医师 博士研究生导师 Professor
+
+擅长 : 脑血管病，脑小血管病，血管性帕金森，血管性认知功能障碍，遗传性及其他罕见病因脑血管病（CADASIL等遗传性脑小血管病、青年卒中、脑静脉系统疾病等），脑白质病等。 Cerebrovascular disease, cerebral small vessel disease, vascular parkinsonism, vascular congnitive impairment, hereditary or cerebrovascular disease or cerebrovascular rare diseases , white matter diseases.
+
+详细介绍
+
+朱以诚，女，主任医师，教授，神经内科主任，神经病学系主任，博士研究生导师。
+  1995年上海医科大学毕业后至北京协和医院工作至今，经过了系统严格的神经系统疾病诊疗训练，在神经系统常见病、罕见病的诊治方面具有较丰富的经验。尤其专注于脑血管病、脑小血管病、血管性帕金森，血管性认知功能障碍，遗传性及其他罕见病因脑血管病（CADASIL等单基因遗传脑小血管病、青年卒中、脑静脉系统疾病等）的临床诊疗，并开展新诊疗技术研究。参与北京协和医院罕见病多学科诊疗，作为主要参加者搭建国家罕见病注册登记系统，致力于罕见病诊疗和研究工作。主持国家自然科学基金、863计划、国家十三五重大专项等科研课题，获得国家科学技术进步二等奖1项，北京市科学技术一等奖1项，二等奖1项。入选国家“百千万人才工程”，被授予“有突出贡献中青年专家”荣誉称号。
+
+------
+Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=科室信息.md} }
+北京协和医院科室详细介绍：
+
+1、内科学系：心内科、呼吸与危重症医学科、消化内科、肾内科、血液内科、风湿免疫科、感染内科、全科医学科（普通内科）、肿瘤内科、MICU、老年医学科、内分泌科、重症医学科（ICU）、儿科、神经内科、心理医学科、皮肤科、变态（过敏）反应科、急诊科、中医科、康复医学科、临床营养科、罕见病医学科。
+
+
+
+2、外科学系：基本外科、骨科、心外科、胸外科、泌尿外科、神经外科、血管外科、整形美容外科、乳腺外科、肝脏外科、麻醉科。
+
+
+
+3、其他科室：妇产科、眼科、耳鼻喉科、口腔科、超声医学科、病理科、检验科、放射科、放射治疗科、核医学科、输血科、药剂科、病案科、国际医疗部、健康医学部（体检中心）、临床药理研究中心。
+]]></system-out>
+  </testcase>
+  <testcase name="testReadDocumentAndStore" classname="com.qunar.java.ai.langchain4j.RAGTest" time="1.721">
+    <system-out><![CDATA[2026-06-08T16:23:38.503+08:00  INFO 9360 --- [           main] ai.djl.util.Platform                     : Found matching platform from: jar:file:/D:/maven3.9.11-repository/ai/djl/huggingface/tokenizers/0.31.1/tokenizers-0.31.1.jar!/native/lib/tokenizers.properties
+2026-06-08T16:23:39.108+08:00  WARN 9360 --- [           main] a.d.h.tokenizers.HuggingFaceTokenizer    : maxLength is not explicitly specified, use modelMaxLength: 512
+dev.langchain4j.store.embedding.inmemory.InMemoryEmbeddingStore@45accb5
+]]></system-out>
+  </testcase>
+  <testcase name="testParsePDF" classname="com.qunar.java.ai.langchain4j.RAGTest" time="0.278">
+    <system-out><![CDATA[DefaultDocument[text=医院名称：
+北京协和医院
+ 
+医院地址：
+（东单院区）北京市东城区帅府园一号，邮编：100730
+（西单院区）北京市西城区大木仓胡同41号，邮编：100032
+ 
+门诊开放时间：
+工作日：8:00 - 17:30
+急诊：24小时开放
+ 
+服务热线： 
+（东单院区）010-69151188
+（西单院区）010-69158100
+ 
+医院简介：
+北京协和医院是集医疗、教学、科研于一体的现代化综合三级甲等医院，是国家卫生健康委指定的全国
+疑难重症诊治指导中心，最早承担外宾医疗任务的医院之一，也是高等医学教育和住院医师规范化培训
+国家级示范基地，临床医学研究和技术创新的国家级核心基地。以学科齐全、技术力量雄厚、特色专科
+突出、多学科综合优势强大享誉海内外。在国家三级公立医院绩效考核中排名第一。 
+ 
+东单院区乘车路线：
+1. 106，108，110，111，116，到东单路口北
+2. 41，104，快到东单路口南
+3. 1，52，728，802，到东单路口西
+4. 10，20，25，37，39，到东单路口东
+5. 103，104，420，803，到新东安市场
+6. 地铁1号线或5号线到东单站，A或B出口向北
+ 
+西单院区乘车路线：
+1. 68到辟才胡同东口
+2. 22，46，102，105，109，603，604，626，690，808，826，到西单商场
+3. 1，10，37，52，70，728，802，到西单路口东
+4. 地铁1号线或4号线到西单站，F1或G出口向北 
+ 
+东单院区预约号取号地点：
+东院区老门诊楼一层大厅挂号窗口或新门诊楼各楼层挂号/收费窗口取号
+ 
+西单院区预约号取号地点：
+西院区门诊楼一层大厅挂号窗口取号
+, metadata=Metadata { metadata = {absolute_directory_path=D:\knowledge, file_name=医院信息.pdf} }]
+]]></system-out>
+  </testcase>
+</testsuite>

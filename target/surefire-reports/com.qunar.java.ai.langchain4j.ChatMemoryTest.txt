@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.qunar.java.ai.langchain4j.ChatMemoryTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 195.7 s -- in com.qunar.java.ai.langchain4j.ChatMemoryTest
